@@ -18,7 +18,7 @@ Shared rules: read https://www.aienos.com/agents/RULES.md first. This file adds 
 ## Installation
 
 ```bash
-git clone https://github.com/aien-dev/synapse.git
+git clone https://interplane.io/drakestapleton/synapse.git
 cd synapse
 cargo build --locked --workspace
 ```

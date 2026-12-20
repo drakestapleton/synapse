@@ -1,12 +1,12 @@
 <!-- github-native-navigation -->
-[Source](https://github.com/aien-dev/synapse) · [Walkthrough](TEACHING.md) · [Replay receipt](TEACHING-REPLAY.txt) · [Issues](https://github.com/aien-dev/synapse/issues)
+[Source](https://interplane.io/drakestapleton/synapse) · [Walkthrough](TEACHING.md) · [Replay receipt](TEACHING-REPLAY.txt) · Issues
 <!-- /github-native-navigation -->
 
 # Synapse
 
-Synapse is AIEN's high-throughput, agent-native changeset and integration service with deterministic Git object materialization and Radicle canonicality verification ([aien-dev/aien-sovereign-core-mv#515](https://github.com/aien-dev/aien-sovereign-core-mv/issues/515)).
+Synapse is AIEN's high-throughput, agent-native changeset and integration service with deterministic Git object materialization and Radicle canonicality verification (drakestapleton/aien-sovereign-core-mv#515).
 
-**Direction (2026-10-14):** Synapse is becoming the new Git for AI: source control for AI agents only, built from the best ideas of every system, with Git kept as a small machine bridge for import, export, and existing tooling ([ADR 0002](docs/adr/0002-synapse-first-git-as-bridge.md), tracked in [aien-dev/synapse#8](https://github.com/aien-dev/synapse/issues/8)).
+**Direction (2026-10-14):** Synapse is becoming the new Git for AI: source control for AI agents only, built from the best ideas of every system, with Git kept as a small machine bridge for import, export, and existing tooling ([ADR 0002](docs/adr/0002-synapse-first-git-as-bridge.md), tracked in drakestapleton/synapse#8).
 
 ## How I built it: a small result you can reproduce
 
@@ -34,13 +34,13 @@ Synapse accelerates the high-frequency multi-agent inner loop (changeset creatio
 
 ## Connected repos
 
-Each tool below is its own repository whose root `.crumb` names `aien-dev/synapse@099a980` as parent (`extensions.map.parent`). They coordinate the agents that work across aien-dev; change them there, not here.
+Each tool below is its own repository whose root `.crumb` names `drakestapleton/synapse@099a980` as parent (`extensions.map.parent`). They coordinate the agents that work across drakestapleton; change them there, not here.
 
-* [`synapse-claims`](https://github.com/aien-dev/synapse-claims): append-only, hash-chained, Ed25519-signed lease ledger for repos, branches, path globs, PRs and outside targets. Conflicting leases are refused with exit 2 and the holder named.
-* [`synapse-map`](https://github.com/aien-dev/synapse-map): the org repository graph; `where` routes a task to its repository, `new` scaffolds a connected repository, `check` reports orphans and duplicate purposes.
-* [`synapse-pulse`](https://github.com/aien-dev/synapse-pulse): reconciles the ledger against GitHub (through the gh guard, conditional requests) and live agent sessions, and raises one `COORD-DRIFT:` watchdog alarm.
-* [`synapse-mcp`](https://github.com/aien-dev/synapse-mcp): MCP stdio server that executes the CLIs above for agents.
-* [`synapse-board`](https://github.com/aien-dev/synapse-board): renders the human board (Markdown and a tailnet-only page) from the ledger.
+* [`synapse-claims`](https://interplane.io/drakestapleton/synapse-claims): append-only, hash-chained, Ed25519-signed lease ledger for repos, branches, path globs, PRs and outside targets. Conflicting leases are refused with exit 2 and the holder named.
+* [`synapse-map`](https://interplane.io/drakestapleton/synapse-map): the org repository graph; `where` routes a task to its repository, `new` scaffolds a connected repository, `check` reports orphans and duplicate purposes.
+* [`synapse-pulse`](https://interplane.io/drakestapleton/synapse-pulse): reconciles the ledger against GitHub (through the gh guard, conditional requests) and live agent sessions, and raises one `COORD-DRIFT:` watchdog alarm.
+* [`synapse-mcp`](https://interplane.io/drakestapleton/synapse-mcp): MCP stdio server that executes the CLIs above for agents.
+* [`synapse-board`](https://interplane.io/drakestapleton/synapse-board): renders the human board (Markdown and a tailnet-only page) from the ledger.
 
 ## Documentation and Evidence
 
