@@ -44,7 +44,7 @@ if os.path.isdir(hive_wt_dir):
 
 ws_agent_dirs = []
 if os.path.isdir(ws_root):
-    prefixes = ("omega-", "sc-", "interplane-", "physics-", "aienos-")
+    prefixes = ("omega-", "sc-", "physics-", "aienos-")
     for d in os.listdir(ws_root):
         p = os.path.join(ws_root, d)
         if os.path.isdir(p) and d.startswith(prefixes):

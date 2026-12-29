@@ -1,4 +1,4 @@
-> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to **omega-mv** ([Interplane](https://interplane.io/drakestapleton/omega-mv) | [GitHub](https://github.com/drakestapleton/omega-mv)), specifically `protocol/synapse/core/`.
+> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to **omega-mv** ([GitHub](https://github.com/drakestapleton/omega-mv)), specifically `protocol/synapse/core/`.
 
 <!-- github-native-navigation -->
 [Source](https://github.com/aien-dev/synapse) · [Walkthrough](TEACHING.md) · [Replay receipt](TEACHING-REPLAY.txt) · [Issues](https://github.com/aien-dev/synapse/issues)

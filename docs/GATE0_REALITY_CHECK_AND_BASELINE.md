@@ -26,7 +26,7 @@ The baseline measurement script [`scripts/measure_gate0_baseline.sh`](../scripts
 | :--- | :--- | :--- |
 | Retained worktrees in `~/workspace/hive-worktrees` | `291` directories | `scripts/measure_gate0_baseline.sh` |
 | Disk usage of `~/workspace/hive-worktrees` | `27,050,585,731` bytes (`25.19 GiB`) | `du -sb ~/workspace/hive-worktrees` |
-| Additional agent clone directories in `~/workspace` | `276` directories | `omega-*`, `sc-*`, `interplane-*`, `physics-*`, `aienos-*` |
+| Additional agent clone directories in `~/workspace` | `276` directories | `omega-*`, `sc-*`, `physics-*`, `aienos-*` |
 | Registered Git worktrees in `aien-sovereign-core` | `150` worktrees | `git -C aien-sovereign-core worktree list` |
 | Registered Git worktrees in `omega` | `310` worktrees | `git -C omega worktree list` |
 | Total tracked lanes / rows in `hive-ledger.md` | `559` (`41` merged, `499` retired, `6` active) | `~/workspace/hive-ledger.md` |
